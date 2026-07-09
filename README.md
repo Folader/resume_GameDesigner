@@ -2,11 +2,11 @@
 Junior Game Designer
 
 Контакты:
-Санкт-Петербург, Россия
-Email: folader82@gmail.com
-Телефон: +7 (965) 762 58 87
-Telegram: @folader
-GitHub: github.com/Folader
+Санкт-Петербург, Россия  
+Email: folader82@gmail.com  
+Телефон: +7 (965) 762 58 87  
+Telegram: @folader  
+GitHub: github.com/Folader  
 
 Цель:
 Получение позиции стажера Game Designer для применения навыков нарративного и системного дизайна в коммерческих проектах.
